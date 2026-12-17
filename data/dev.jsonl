@@ -1,0 +1,40 @@
+{"question_id": "dev-001", "doc_id": "d025", "question": "Of the four missions of Indian Space Program's space mission from 2012 to 2017, which mission includes the launch of least number of satellites?", "category": "visual", "relevant": [1]}
+{"question_id": "dev-002", "doc_id": "d021", "question": "Is the Germanwings Facebook account logo consistent before and after the first 120 minutes?", "category": "multi", "relevant": [7, 8, 9]}
+{"question_id": "dev-003", "doc_id": "d020", "question": "How many lines are highlighted in yellow on the first page? Give me an integer.", "category": "text", "relevant": [0]}
+{"question_id": "dev-004", "doc_id": "d020", "question": "what are the names of Unit 1 and Unit 2 in Semester 1:quarter 1?", "category": "multi", "relevant": [1, 2]}
+{"question_id": "dev-005", "doc_id": "d024", "question": "Which model has the highest F1 score for Spanish (es)?", "category": "table", "relevant": [7]}
+{"question_id": "dev-006", "doc_id": "d020", "question": "How to prepare for Tomorrow's Workplace Skills for QUARTER 3?", "category": "text", "relevant": [15]}
+{"question_id": "dev-007", "doc_id": "d021", "question": "What colors are the Lufthansa logo within the first 90 minutes and afterward until 120 minutes?", "category": "multi", "relevant": [6, 7]}
+{"question_id": "dev-008", "doc_id": "d022", "question": "Which executive directors have attended Board Meetings more than 6 times?", "category": "table", "relevant": [8]}
+{"question_id": "dev-009", "doc_id": "d022", "question": "What was the value of absolute percentage shortfall in India's GDP growth from 2002 to 2003 compared to the forecast?", "category": "text", "relevant": [0]}
+{"question_id": "dev-010", "doc_id": "d025", "question": "What is NARL stand for in this document?", "category": "text", "relevant": [18]}
+{"question_id": "dev-011", "doc_id": "d022", "question": "Where are the two plants of GODFREY PHILLIPS INDIA LIMITED located?", "category": "text", "relevant": [14]}
+{"question_id": "dev-012", "doc_id": "d024", "question": "What is the first step in the MLQA annotation pipeline?", "category": "visual", "relevant": [2]}
+{"question_id": "dev-013", "doc_id": "d023", "question": "Who has the longest tenure as an executive officer at Costco?", "category": "visual", "relevant": [13]}
+{"question_id": "dev-014", "doc_id": "d020", "question": "How many quizzes are there in units 4, 5, and 6 combined?", "category": "multi", "relevant": [3, 4, 5]}
+{"question_id": "dev-015", "doc_id": "d023", "question": "How many employees did the company have in Canada in 2022?", "category": "table", "relevant": [11]}
+{"question_id": "dev-016", "doc_id": "d021", "question": "How many blogs mentioned Germanwings?", "category": "visual", "relevant": [17]}
+{"question_id": "dev-017", "doc_id": "d022", "question": "Who are the non-executive and independent directors of GODFREY PHILLIPS INDIA LIMITED? Enumerate all of them in a list.", "category": "table", "relevant": [8]}
+{"question_id": "dev-018", "doc_id": "d019", "question": "According to the survey, how many US adults think it's acceptable for the criminal justice system to use automated criminal risk scores?", "category": "multi", "relevant": [14, 28]}
+{"question_id": "dev-019", "doc_id": "d021", "question": "How many instances of Lufthansa's official website are presented?", "category": "multi", "relevant": [10, 12]}
+{"question_id": "dev-020", "doc_id": "d019", "question": "Among all the emotions that social media makes users feel, what was the 4th most popular emotion?", "category": "visual", "relevant": [21]}
+{"question_id": "dev-021", "doc_id": "d023", "question": "What was the total revenue for the Company in the United States in 2022?", "category": "table", "relevant": [65]}
+{"question_id": "dev-022", "doc_id": "d019", "question": "How many U.S. adults express their opinions on if social media provides an accurate picture of how society feels about important issues?", "category": "multi", "relevant": [20, 28]}
+{"question_id": "dev-023", "doc_id": "d021", "question": "How many Tweets are attributed to Germanwings, Lufthansa, and Airbus in total?", "category": "table", "relevant": [15]}
+{"question_id": "dev-024", "doc_id": "d024", "question": "Calculate the average F1 score across all context languages when the question language is German (de).", "category": "table", "relevant": [7]}
+{"question_id": "dev-025", "doc_id": "d025", "question": "What does the map in the report shows?", "category": "visual", "relevant": [16]}
+{"question_id": "dev-026", "doc_id": "d020", "question": "what's the topic of UNIT 14?", "category": "text", "relevant": [9]}
+{"question_id": "dev-027", "doc_id": "d023", "question": "What was the total average sales per warehouse for the company in the fiscal year 2013?", "category": "table", "relevant": [25]}
+{"question_id": "dev-028", "doc_id": "d022", "question": "What are the bankers' names associated with GODFREY PHILLIPS INDIA LIMITED?", "category": "text", "relevant": [7]}
+{"question_id": "dev-029", "doc_id": "d024", "question": "Does XLM outperform M-BERT in Vietnamese and Chinese for the XLT task?", "category": "text", "relevant": [6]}
+{"question_id": "dev-030", "doc_id": "d025", "question": "What are the uses of Indian remote sensing satellite constellation?", "category": "text", "relevant": [5]}
+{"question_id": "dev-031", "doc_id": "d023", "question": "What was the gross margin percentage for the year 2020?", "category": "table", "relevant": [30]}
+{"question_id": "dev-032", "doc_id": "d024", "question": "Calculate the average number of instances per article for the Arabic language using the numbers provided in Table 4.", "category": "table", "relevant": [4]}
+{"question_id": "dev-033", "doc_id": "d021", "question": "How many figures are related to Airbus?", "category": "multi", "relevant": [6, 10, 13]}
+{"question_id": "dev-034", "doc_id": "d024", "question": "Based on the trends observed in Figure 3, which language seems to handle \"Where\" questions almost as well as the overall performance?", "category": "visual", "relevant": [6]}
+{"question_id": "dev-035", "doc_id": "d020", "question": "How many critical thinking case studies are included in all the assignments?", "category": "multi", "relevant": [2, 3, 6]}
+{"question_id": "dev-036", "doc_id": "d019", "question": "How many charts are shown in the first 10 pages of the document?", "category": "multi", "relevant": [3, 5, 6, 8, 9]}
+{"question_id": "dev-037", "doc_id": "d022", "question": "What are the years specified in the pie chart of the document? Format all of the years in a list like ['2006', '2007', '2011']", "category": "visual", "relevant": [1]}
+{"question_id": "dev-038", "doc_id": "d019", "question": "Among all interviewees in the survey, what percentage of people are 18-29 years old and think possible for computers to make decisions without human bias?", "category": "visual", "relevant": [8]}
+{"question_id": "dev-039", "doc_id": "d019", "question": "Among the US adults who think it's acceptable for companies to use automatic peronsal finance scores, what proportion of these people thinks because it would be effective?", "category": "visual", "relevant": [12]}
+{"question_id": "dev-040", "doc_id": "d023", "question": "Did the company declare cash dividends in 2022?", "category": "text", "relevant": [57]}

@@ -1,0 +1,100 @@
+{"question_id": "test-001", "doc_id": "d004", "question": "Which group accounts for the second largest share in terms of religious demographics in Slide 4 in 2014?"}
+{"question_id": "test-002", "doc_id": "d004", "question": "Comparing to the Telecom Operators in 2014 and 2013-2014, What are the Operators that are not in common? Please list the names in list format, e.g., [\"a\",\"b\"]"}
+{"question_id": "test-003", "doc_id": "d018", "question": "List all the different icons about networks that can be found in Status Bar"}
+{"question_id": "test-004", "doc_id": "d017", "question": "By what percentage has gross profit increased in Q1 of 2023 compared to Q1 of 2022?"}
+{"question_id": "test-005", "doc_id": "d012", "question": "What does Costco rely heavily on for its financial performance in FY2021?"}
+{"question_id": "test-006", "doc_id": "d011", "question": "what is total current assets in FY2023 for Bestbuy? Answer in million."}
+{"question_id": "test-007", "doc_id": "d006", "question": "what is the CA, Bar no of the report?"}
+{"question_id": "test-008", "doc_id": "d011", "question": "what proportion does Best Buy have female employees in new, salaried field positions  for the fiscal year ending January 28, 2023?"}
+{"question_id": "test-009", "doc_id": "d002", "question": "How many questions are there about URL timeout issues?"}
+{"question_id": "test-010", "doc_id": "d013", "question": "What type of majority is needed in Austria's National Council to adopt laws with constitutional status?"}
+{"question_id": "test-011", "doc_id": "d009", "question": "Did President Donald J. Trump withdraw the US from the Paris Agreement?"}
+{"question_id": "test-012", "doc_id": "d014", "question": "Which metric showed the highest correlation with human judgments for the en-cs language pair according to Table 1?"}
+{"question_id": "test-013", "doc_id": "d007", "question": "Has the FDA approved Florida's plan to import drugs from Canada?"}
+{"question_id": "test-014", "doc_id": "d016", "question": "According to this report, among the Hispanics shaped by four current personal financial situation, which situation involves the highest percentage that expects their future financial situation to get a lot worse?"}
+{"question_id": "test-015", "doc_id": "d013", "question": "On which page does the document list the information about France?"}
+{"question_id": "test-016", "doc_id": "d004", "question": "In the slide that includes Mobile Internet Demographics and Trends, how many colors are there in the chart in the top right corner?"}
+{"question_id": "test-017", "doc_id": "d004", "question": "What is the name of the second largest telecom operator in terms of the number of subscribers in the period 2013-2014?"}
+{"question_id": "test-018", "doc_id": "d005", "question": "what is the FY2015 unadjusted EBITDA % margin for Netflix?Answer in percentage term, round to one decimal place."}
+{"question_id": "test-019", "doc_id": "d008", "question": "What was the year-on-year percentage change in Toyota's operating income for fiscal 2021?"}
+{"question_id": "test-020", "doc_id": "d011", "question": "how many Domestic store does Best Buy have in fiscal 2023?"}
+{"question_id": "test-021", "doc_id": "d010", "question": "Calculate the decline in the company's gross profit in dollars from 2019 to 2020."}
+{"question_id": "test-022", "doc_id": "d007", "question": "How many additional reservists did the Israeli government approve to call-up?"}
+{"question_id": "test-023", "doc_id": "d007", "question": "Did an Israeli ground invasion of Gaza appear imminent according to the document?"}
+{"question_id": "test-024", "doc_id": "d018", "question": "What are the last four example websites in the figure of Page 29"}
+{"question_id": "test-025", "doc_id": "d015", "question": "which age group experienced the greatest change in the percentage holding an \"unfavorable\" opinion of China between 2005 and 2010?"}
+{"question_id": "test-026", "doc_id": "d005", "question": "what percentage did Global streaming memberships increase from 2014 to 2015?Answer in percentage term, round to one decimal places."}
+{"question_id": "test-027", "doc_id": "d002", "question": "How many pages for the hatom data type in the Structured Markup?"}
+{"question_id": "test-028", "doc_id": "d002", "question": "What is the Top-Level Page name of the page with the slowest page processing time?"}
+{"question_id": "test-029", "doc_id": "d008", "question": "What is the percentage of shares held by the largest shareholder listed in the report?"}
+{"question_id": "test-030", "doc_id": "d001", "question": "What is the percentage gap between male 65+ age group who use internet and  broadband at home in the Pew Research Center’s Internet Project July 18-September 30, 2013 tracking survey? Please write the answer into float format."}
+{"question_id": "test-031", "doc_id": "d005", "question": "what is research and development expense of Neflix in FY 2015? Answer in thousands."}
+{"question_id": "test-032", "doc_id": "d014", "question": "What are the inputs to the Translation Ranking model depicted in Figure 2?"}
+{"question_id": "test-033", "doc_id": "d017", "question": "What percentage of users are under 35?"}
+{"question_id": "test-034", "doc_id": "d008", "question": "What is the role of the Board of Directors in Toyota's Corporate Governance structure?"}
+{"question_id": "test-035", "doc_id": "d013", "question": "Explain the distinction between the three broad types of majority vote requirements outlined in the report."}
+{"question_id": "test-036", "doc_id": "d011", "question": "what is Cash and cash equivalents for Best Buy for the fiscal year ending January 28, 2023? Answer in million"}
+{"question_id": "test-037", "doc_id": "d003", "question": "How many cats are there in the images on page 1?"}
+{"question_id": "test-038", "doc_id": "d009", "question": "How does the Paris Agreement aim to address climate change?"}
+{"question_id": "test-039", "doc_id": "d010", "question": "How many Lovisa stores were there in Australia in 2020?"}
+{"question_id": "test-040", "doc_id": "d007", "question": "Has David C. Banks announced any changes to New York City's school admissions policies?"}
+{"question_id": "test-041", "doc_id": "d009", "question": "Is there a research collaboration between the UK and the US on air quality?"}
+{"question_id": "test-042", "doc_id": "d014", "question": "What is the purpose of the triplet margin loss in the Translation Ranking model, as shown in Figure 2?"}
+{"question_id": "test-043", "doc_id": "d014", "question": "How does the Translation Ranking model process its inputs according to Figure 2?"}
+{"question_id": "test-044", "doc_id": "d003", "question": "How many people are there in the images on the cover?"}
+{"question_id": "test-045", "doc_id": "d011", "question": "what goodwill does Best Buy have for for the fiscal year ending January 28, 2023?"}
+{"question_id": "test-046", "doc_id": "d014", "question": "Which metric has the highest Kendall's Tau (τ) correlation for the lt-en language pair?"}
+{"question_id": "test-047", "doc_id": "d012", "question": "what is current liabilities to total liabilities for COSTCO in FY2021? Round your answer to three decimal places."}
+{"question_id": "test-048", "doc_id": "d001", "question": "How many 65+ age group people go online 3-5 times per week or Every day in the Pew Research Center’s Internet Project July 18-September 30, 2013 tracking survey?"}
+{"question_id": "test-049", "doc_id": "d004", "question": "Looking at the Slide of country overview, by what percent did \"Smartphone Penetration\" grow between 2013 and 2015?"}
+{"question_id": "test-050", "doc_id": "d001", "question": "What is the gap between male 65+ age group who use internet and  broadband at home in the Pew Research Center’s Internet Project July 18-September 30, 2013 tracking survey? Please write the answer into float format."}
+{"question_id": "test-051", "doc_id": "d006", "question": "Which officer verify and signed the complaint?"}
+{"question_id": "test-052", "doc_id": "d009", "question": "Has a bill been introduced in the US Senate to revise ethylene oxide emissions standards under the Clean Air Act?"}
+{"question_id": "test-053", "doc_id": "d007", "question": "Has the New York Times' racial equity audit of the Administration for Children’s Services been publicly released?"}
+{"question_id": "test-054", "doc_id": "d003", "question": "How many people are there in total in the MQA Executive Leadership and the Prosecution Services Staff?"}
+{"question_id": "test-055", "doc_id": "d010", "question": "Which country showed the largest increase in the number of Lovisa stores from 2018 to 2020?"}
+{"question_id": "test-056", "doc_id": "d001", "question": "Among the Higher-income seniors, what are the percentage of them go online, has smartphone phone, and own a tablet computer? Please write the answer in the list format and in descend order,e.g., [\"9%\",\"8%\"] in the Pew Research Center’s Internet Project July 18-September 30, 2013 tracking survey?"}
+{"question_id": "test-057", "doc_id": "d007", "question": "Is PwC allowing its United States employees to work remotely forever?"}
+{"question_id": "test-058", "doc_id": "d015", "question": "How much did the proportion of the favorable views of China among the American public decresed from 2005 to 2020?"}
+{"question_id": "test-059", "doc_id": "d014", "question": "What loss function is optimized in the Translation Ranking model architecture?"}
+{"question_id": "test-060", "doc_id": "d005", "question": "What is sales to working capital ratio of Neflix in FY 2015?Round your answer to two decimal places."}
+{"question_id": "test-061", "doc_id": "d008", "question": "What is the energy efficiency target for Toyota's compact SUV in the bZ series?"}
+{"question_id": "test-062", "doc_id": "d010", "question": "What was the total remuneration for Non-Executive Directors in 2020?"}
+{"question_id": "test-063", "doc_id": "d011", "question": "what is the change of  Best Buy's gross margins change from FY2022 to FY2021? Answer in percentage terms, round to 2 decimal places."}
+{"question_id": "test-064", "doc_id": "d018", "question": "How many interface layout examples of virtual keypads are shown in Chapter 3 for text input purpose?"}
+{"question_id": "test-065", "doc_id": "d012", "question": "How much shares did COSTCO repurchase in FY2021?"}
+{"question_id": "test-066", "doc_id": "d010", "question": "What is the percentage change in the number of offshore stores from FY18 to FY19."}
+{"question_id": "test-067", "doc_id": "d015", "question": "What percentage does Republicans in the United States rate China's response good to the COVID-19 pandemic?"}
+{"question_id": "test-068", "doc_id": "d016", "question": "From this report, which subgroup among Hispanics has gained most confidence from 2008 to 2015?"}
+{"question_id": "test-069", "doc_id": "d001", "question": "How many people who do not go online or only use SNS in the Older Adults and Technology by Princeton Survey Research Associates International from July 18 to September 30, 2013?"}
+{"question_id": "test-070", "doc_id": "d016", "question": "According to this report, from 2014 to 2015, one group has the most significant drop of percentage of households claiming their income was falling behind cost of living.\nWhich group is this, and what is the percentage droped?"}
+{"question_id": "test-071", "doc_id": "d006", "question": "Which pages have information blacked out? List the page numbers in a list like [2, 3, 5]."}
+{"question_id": "test-072", "doc_id": "d002", "question": "According to the multi-channel conversion visualizer, which channel led to the most conversions?"}
+{"question_id": "test-073", "doc_id": "d016", "question": "According to the report, how do 5% of the Latinos see economic upward mobility for their children?"}
+{"question_id": "test-074", "doc_id": "d006", "question": "How many signatures are appeared on the page 15 and page 16? Write the answer in the float format."}
+{"question_id": "test-075", "doc_id": "d017", "question": "What animals appear on page nine? Enumerate them in a list."}
+{"question_id": "test-076", "doc_id": "d015", "question": "Assume that in a survey conducted after July 2020, the percentage of Americans who believe China has done a \"good\" job dealing with the coronavirus outbreak increased by 10 percentage points, then what percentage of Americans would believe China has done a \"bad\" job (assuming the percentage of all the other options stays the same)?"}
+{"question_id": "test-077", "doc_id": "d006", "question": "What are the amounts on checks issued to the Mont Blanc company? Enumerate each amount within a list."}
+{"question_id": "test-078", "doc_id": "d002", "question": "What is the average session duration for desktop?"}
+{"question_id": "test-079", "doc_id": "d005", "question": "what method did netflix use to pay the dividend to shareholders in FY2015."}
+{"question_id": "test-080", "doc_id": "d006", "question": "What is the sum of numbers that are written manually on the page 15 and page 16? Write the answer in the float format."}
+{"question_id": "test-081", "doc_id": "d001", "question": "What is the gap of 65+ people with College graduate contain a cell phone and a tablet computer in the Pew Research Center’s Internet Project July 18-September 30, 2013 tracking survey. ?"}
+{"question_id": "test-082", "doc_id": "d015", "question": "Assume that after July 2020, the percentage of Republicans who believe \"China is an enemy of the U.S.\" increased by 10 percentage points, while the percentage of Democrats remained the same.  What would be the difference in the percentage between Republicans and Democrats at that time?"}
+{"question_id": "test-083", "doc_id": "d009", "question": "On what date did President Biden sign the National Security Memorandum to address IUU fishing and related harmful fishing practices?"}
+{"question_id": "test-084", "doc_id": "d003", "question": "Who produced the document that was revised on May 2016?"}
+{"question_id": "test-085", "doc_id": "d003", "question": "How many strengths and weaknesses are metioned in Appendix C? Represent these two numbers as format of list."}
+{"question_id": "test-086", "doc_id": "d009", "question": "Are Welsh ministers required to consult the natural resources body for Wales before making regulations?"}
+{"question_id": "test-087", "doc_id": "d010", "question": "What percentage of the product was moved through the China warehouse?"}
+{"question_id": "test-088", "doc_id": "d017", "question": "How many triangles appear on the eighth side?"}
+{"question_id": "test-089", "doc_id": "d012", "question": "what is total liabilities for COSTCO in FY 2021?Answer in millions."}
+{"question_id": "test-090", "doc_id": "d002", "question": "Which of the following company logos do not appear in the slides? Facebook, AWS, Cargo and Manta."}
+{"question_id": "test-091", "doc_id": "d013", "question": "Does the Constitution of the Philippines require a two-thirds majority to declare war?"}
+{"question_id": "test-092", "doc_id": "d005", "question": "what is advertsing expense to sales ratio of Neflix in FY 2015? Round your answer to three decimal places."}
+{"question_id": "test-093", "doc_id": "d008", "question": "What is the primary goal of the Fleet Management System of Toyota?"}
+{"question_id": "test-094", "doc_id": "d013", "question": "Does Bulgaria require a three-fourths majority for constitutional amendments?"}
+{"question_id": "test-095", "doc_id": "d003", "question": "What is the name of the governor as mentioned on the first page of the document?"}
+{"question_id": "test-096", "doc_id": "d012", "question": "What is common equity  for COSTCO in FY2021?"}
+{"question_id": "test-097", "doc_id": "d004", "question": "What are the Online Games native major internet companies and the Telecom Operator name of the second largest Prepaid ARPU in 2008? Please list the answer in list with reverse alphabetical order."}
+{"question_id": "test-098", "doc_id": "d012", "question": "How many membership warehouses did COSTCO operate at 2021?"}
+{"question_id": "test-099", "doc_id": "d013", "question": "Does Costa Rica require a two-thirds majority of all members for approving international treaties?"}
+{"question_id": "test-100", "doc_id": "d008", "question": "What is the largest category of shareholders shown in the company's ownership breakdown?"}
