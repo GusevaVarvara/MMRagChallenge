@@ -15,6 +15,8 @@
 
 **Результат на лидерборде (test, 100 вопросов):** Recall@5 **0.8083**, nDCG@5 **0.7250**, MRR@5 **0.7095**, AllEvidence@5 **0.7800**.
 
+---
+
 **Основные файлы репозитория:**
 - `retrieval.py` — построение индекса и поиск,
 - `solution.ipynb` — ноутбук со всеми экспериментами и воспроизведением на colab GPU,
@@ -24,5 +26,3 @@
 - `requirements.txt` — зависимости,
 - `data/` — данные (`pages.jsonl`, `dev.jsonl`, `test.jsonl`),
 - `baseline.py`, `evaluate.py`, `challenge.py`, `submit.py` — стартовые скрипты для baseline, проверки и отправки.
-
----
